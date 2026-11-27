@@ -1,0 +1,4 @@
+interface:
+  display_name: "Adversarial Review Loop"
+  short_description: "Run strict artifact review gates"
+  default_prompt: "Use $adversarial-review-loop to adversarially review this handoff before dispatch."

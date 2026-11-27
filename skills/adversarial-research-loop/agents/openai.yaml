@@ -1,0 +1,6 @@
+interface:
+  display_name: "Adversarial Research Loop"
+  short_description: "High-scrutiny research with adversarial review"
+  default_prompt: "Use $adversarial-research-loop to research this with independent source checks and adversarial review."
+policy:
+  allow_implicit_invocation: true

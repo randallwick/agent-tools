@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cleanup"
+  short_description: "Fast-forward and clean up a merged feature branch"
+  default_prompt: "Use $cleanup to verify this task's PR is merged, fast-forward the local base branch, and remove its merged feature branch while preserving unrelated work."

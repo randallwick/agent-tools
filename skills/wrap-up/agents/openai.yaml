@@ -1,0 +1,4 @@
+interface:
+  display_name: "Wrap Up"
+  short_description: "Finish PR, activation, merge, and branch cleanup"
+  default_prompt: "Use $wrap-up to finish the current task, skipping PR creation and activation when already completed."
